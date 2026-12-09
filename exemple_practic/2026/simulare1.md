@@ -16,6 +16,6 @@ Constrangeri:
 Cerințe
 1. Scrieți un script SQL care creează un model relațional pentru a reprezenta datele. Populati tabelele cu cel putin 3 intrari. (4p)
 2. Creați o procedură stocată care primește un sponsor, un tribut și o sumă și adaugă sponsorizarea. Dacă sponsorul sprijină deja tributul, suma primită se adaugă la suma existentă. (3p)
-3. Creați o funcție care primește ca parametru numele unui district și afișează numele districtului, numele și prenumele tributului, numele sponsorului și suma pentru toate sponsorizările tributilor din acel district. (2p)
+3. Creați o funcție care primește ca parametru numele unui district și afișează numele districtului, numele și prenumele tributului, numele sponsorului și suma pentru toate sponsorizările tributurilor din acel district. (2p)
 
 1p oficiu
