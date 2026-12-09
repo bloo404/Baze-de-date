@@ -10,9 +10,8 @@ Sunteți programator în backend la „InvestYourStashMaster“, o aplicație de
 2. Scrieți o procedură stocată care înregistrează o vânzare de acțiuni. Investitorul, compania și cantitatea vor fi parametrii procedurii. Dacă investitorul deține mai puține acțiuni decât cantitatea cerută, se va afișa „Investitorul [NUME] [PRENUME] nu are destule acțiuni [SIMBOL]. Diamond hands, dar portofel gol!“ și se va returna codul de eroare 1. În caz de succes, se scade cantitatea din portofoliu.
 3. Creați un view care afișează pentru fiecare companie numărul de tranzacții efectuate, inclusiv pentru companiile la care nimeni nu a investit încă.
 
-1 - 3.5 puncte
+1 - 1 puncte
 2 - 3 p
 3 - 2 p
 
 oficiu 1 p
-prezentare 0.5 p

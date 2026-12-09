@@ -35,9 +35,9 @@ Informatică Română
 | [6](./materiale/L3/) | - | Clarificare cerințe L3, exerciții, notare L3 |
 | [7](./materiale/L4/) | Deadline L3 | Recapitulare curs, [Anunț L4](./materiale/L4/), exerciții, notare L3 |
 | [8](./materiale/L4/) | - | Clarificare cerințe L4, 4NF, 5NF, NATURAL JOIN, exerciții |
-| [9](./materiale/L4/) | - | TBD |
-| [10](./materiale/L5/) | Deadline L4 | TBD, [Anunț L5](./materiale/L5/), notare L4 |
-| [11](./materiale/L5/) | - | Simulare practic 1 oră, 1 oră verificat teme |
-| [12](./exemple_practic/) | Deadline L5 | TBD, notare L5 |
-| [13](./exemple_practic/) | - | TBD 2026 (6-7 ianuarie zile libere) |
+| [9](./materiale/L4/) | - | Clarificare cerințe L4, exerciții cu indecși și experimentare pe eficiența lor |
+| [10](./materiale/L5/) | Deadline L4 | [Anunț L5](./materiale/L5/), notare L4 |
+| [11](./materiale/L5/) | - | Simulare practic 1 oră, aplicat plan de execuție, colectat feedback |
+| [12](./exemple_practic/) | Deadline L5 | Scenarii interviuri, ACID, notare L5 |
+| [13](./exemple_practic/) | - | Clarificat întrebări examen practic |
 | 14 | - | Examen practic (1h) + Verificare (1h) |
